@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>rci_hqp_controller</name>
+  <version>1.0.0</version>
+  <description>HQP controller core library for RCI (ROS 2)</description>
+
+  <maintainer email="leesai2000@khu.ac.kr">Leesai Park</maintainer>
+  <license>BSD</license>
+
+  <!-- build system -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- C++ / math deps -->
+  <depend>boost</depend>
+  <depend>eigen3_cmake_module</depend>
+  <depend>pinocchio</depend>
+  <depend>eiquadprog</depend>
+
+  <!-- If you really use eigenpy in your C++ code (usually not needed), keep it -->
+  <!-- <depend>eigenpy</depend> -->
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

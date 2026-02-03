@@ -1,0 +1,10 @@
+# rci_interfaces/action/SE3.action
+
+geometry_msgs/Pose[] target_poses
+float32[] durations
+bool relative
+bool wholebody
+---
+bool is_completed
+---
+float32 percent_complete

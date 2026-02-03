@@ -1,0 +1,30 @@
+<mujoco model="object">
+  <worldbody>
+    <body name="object" pos="0.5 0 0.35">
+        <!-- T 블록 자유이동 -->
+        <joint type="free" name="object"/>
+
+        <!-- 관성: 일단 간단히 기존 값 유지 -->
+        <inertial pos="0 0 0" mass="0.1" diaginertia="0.000067 0.000067 0.000067" />
+
+        <!-- 세로 기둥 (stem) → 약 20~25% 축소 -->
+        <geom name="t_stem"
+              type="box"
+              size="0.015 0.045 0.015"    
+              pos="0 0 0"
+              rgba="1 0 0 1"
+              condim="3"
+              friction="0.4 0.005 0.0001"/>
+
+        <!-- 윗부분 (top bar) → 마찬가지로 축소 -->
+        <geom name="t_top"
+              type="box"
+              size="0.045 0.015 0.015"    
+              pos="0 0.045 0"           
+              rgba="1 0 0 1"
+              condim="3"
+              friction="0.4 0.005 0.0001"/>
+
+    </body>
+  </worldbody>
+</mujoco>

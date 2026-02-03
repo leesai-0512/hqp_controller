@@ -1,0 +1,22 @@
+rci_simulation_node:
+  ros__parameters:
+    topics:
+        joint_states: "/robot/joint_states"
+        joint_command: "/robot/actuator_cmd"
+    
+    robot:
+      urdf: "/home/home/qp_manipulator_ws/src/franka_description/robots/panda/panda.urdf"
+
+    is_bimanual: false
+    arm:
+      state_dof: 9
+      gripper_dof: 2
+      arm_dof: 7
+      gripper_ctrl: false 
+      ee_frame: "panda_joint7"
+      gains:
+        posture_kp: [1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0]
+        ee_kp: [1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0]
+
+    ctrl:
+      default_posture_duration: 0.1

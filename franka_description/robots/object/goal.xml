@@ -1,0 +1,25 @@
+<mujoco model="goal">
+  <worldbody>
+    <body name="goal" pos="0.5 0.2 0.3301">
+
+      <!-- T-STEM (세로 기둥) - z를 매우 얇게 -->
+      <geom name="goal_stem"
+            type="box"
+            size="0.015 0.045 0.00001" 
+            pos="0 0 0"
+            rgba="0 0 0 1"
+            contype="0"
+            conaffinity="0"/>
+
+      <!-- T-TOP (윗 가로 바) - T-block과 동일한 offset -->
+      <geom name="goal_top"
+            type="box"
+            size="0.045 0.015 0.00001"
+            pos="0 0.045 0"
+            rgba="0 0 0 1"
+            contype="0"
+            conaffinity="0"/>
+
+    </body>
+  </worldbody>
+</mujoco>

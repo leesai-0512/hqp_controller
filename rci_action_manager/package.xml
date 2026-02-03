@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>rci_action_manager</name>
+  <version>0.0.0</version>
+  <description>action mannager openarm</description>
+  <maintainer email="leesai2000@khu.ac.kr">Leesai Park</maintainer>
+  <license>MIT</license>
+
+  <!-- build system -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- ROS2 core -->
+  <depend>rclcpp</depend>
+  <depend>rclcpp_action</depend>
+  <!-- msgs -->
+  <depend>geometry_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+
+
+  <!-- your project package -->
+  <depend>rci_hqp_controller</depend>
+  <depend>rci_interfaces</depend>
+  <!-- If you use Eigen via CMake find_package(Eigen3), usually no ROS <depend> needed -->
+  <!-- Optional: helps find Eigen3 via CMake on some distros -->
+  <!-- <build_depend>eigen3_cmake_module</build_depend> -->
+
+  <export>
+    <build_type>ament_cmake</build_type>
+    <!-- If you are a ros2_control plugin, you might add pluginlib exports later -->
+  </export>
+</package>
